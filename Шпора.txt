@@ -1,0 +1,25 @@
+<!-- Цвет текста -->
+<p class="text-primary">Синий текст</p>
+<p class="text-secondary">Серый текст</p>
+<p class="text-success">Зеленый текст</p>
+<p class="text-danger">Красный текст</p>
+<p class="text-warning">Желтый текст</p>
+<p class="text-info">Голубой текст</p>
+<p class="text-light">Белый текст (на темном фоне)</p>
+<p class="text-dark">Темный текст</p>
+<p class="text-white">Белый текст</p>
+<p class="text-black">Черный текст</p>
+<p class="text-muted">Приглушенный серый</p>
+
+<!-- Цвет фона -->
+<div class="bg-primary">Синий фон</div>
+<div class="bg-secondary">Серый фон</div>
+<div class="bg-success">Зеленый фон</div>
+<div class="bg-danger">Красный фон</div>
+<div class="bg-warning">Желтый фон</div>
+<div class="bg-info">Голубой фон</div>
+<div class="bg-light">Светлый фон</div>
+<div class="bg-dark">Темный фон</div>
+<div class="bg-white">Белый фон</div>
+<div class="bg-black">Черный фон</div>
+<div class="bg-transparent">Прозрачный фон</div>
